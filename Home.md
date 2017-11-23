@@ -33,12 +33,12 @@ Foram selecionados 5 usuários para aplicar o teste de usabilidade, alunos do cu
   * As informações carregaram sem nenhum problema em todos os dispositivos.
 
   * Seguem as opiniões em relação à forma em que as informações são apresentadas no app:
-
-- Bastante claras e intuitivas, sem dificuldade na utilização;
-	- Muito interessante, todas as informações foram passadas de forma clara;
-	- Bem interessante, pois tudo ficou visível e fácil de encontrar e usar;
-	- Em geral a distribuição é bem clara. Como sugestão deixo que talvez fosse interessante separar o item de características em guias menores;
-	- Muito boa a interface, facilmente manipulada. 
-
+  
+   
+          -Bastante claras e intuitivas, sem dificuldade na utilização;
+          -Muito interessante, todas as informações foram passadas de forma clara;
+          -Bem interessante, pois tudo ficou visível e fácil de encontrar e usar;
+          -Em geral a distribuição é bem clara. Como sugestão deixo que talvez fosse interessante separar o item de características em guias menores;
+          -Muito boa a interface, facilmente manipulada. 
 
 
