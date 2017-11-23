@@ -1,5 +1,3 @@
-###   Welcome to the Projeto-II-Debora-e-Michele wiki!
-
 ## Relatório Teste de Usabilidade
 
 ### Objetivo do teste de Usabilidade:
